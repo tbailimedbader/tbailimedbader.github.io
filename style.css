@@ -352,17 +352,8 @@ a, button, [role="button"], .shot:not(.empty), .lb, .lb img {
   .choice[aria-expanded="true"]::before, .choice[aria-expanded="true"]::after { animation: none; }
 }
 
-/* ---------- GitHub button on project cards ---------- */
-.gh {
-  display: inline-flex; align-items: center; gap: 9px;
-  padding: 10px 16px; border: 1px solid var(--line-strong); border-radius: 999px;
-  font-size: 14px; font-weight: 500;
-  background: color-mix(in srgb, var(--c) 8%, transparent);
-  transition: background .25s, color .25s, border-color .25s, transform .3s var(--ease);
-}
-.gh .i { width: 16px; height: 16px; }
-.gh span { color: var(--muted); transition: transform .3s var(--ease), color .2s; }
-.gh:hover, .gh:focus-visible {
-  background: var(--c); border-color: var(--c); color: #0a0a0c; transform: translateY(-2px);
-}
-.gh:hover span, .gh:focus-visible span { color: inherit; transform: translate(2px, -2px); }
+/* ---------- Buttons inside project details reuse the animated .choice style ---------- */
+.plinks { padding-block: 4px; }
+
+/* ---------- CV button in the Contact section ---------- */
+.cvrow { display: flex; margin: 28px 0 0; }

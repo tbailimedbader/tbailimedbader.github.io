@@ -413,7 +413,7 @@
       "links": [
         {
           "label": "View on GitHub",
-          "url": "https://github.com/tbailimedbader/NearlyExact"
+          "url": "https://github.com/tbailimedbader/nearly-exact"
         }
       ],
       "images": [
