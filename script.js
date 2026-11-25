@@ -410,7 +410,12 @@
         "Git",
         "GitHub"
       ],
-      "links": [],
+      "links": [
+        {
+          "label": "View on GitHub",
+          "url": "https://github.com/tbailimedbader/NearlyExact"
+        }
+      ],
       "images": [
         {
           "src": "images/nearlyexact-1.png",
@@ -637,13 +642,13 @@
         <p class="more">${p.more}</p>
         <ul class="pts">${p.points.map((t, k) => `<li style="--k:${k}">${t}</li>`).join("")}</ul>
         ${p.software.length ? `<p class="swl mono"><span>Software</span>${p.software.join(" · ")}</p>` : ""}
+        ${p.links.length ? `<p class="plinks">${p.links.map((l) => `<a class="gh" href="${l.url}" target="_blank" rel="noopener noreferrer">${ico("github")}${l.label} <span aria-hidden="true">↗</span></a>`).join("")}</p>` : ""}
         <div class="gallery">${p.images.map((im) => `
           <figure class="shot">
             <img src="${im.src}" alt="${im.alt}" loading="lazy">
             
             <figcaption class="mono">${im.cap}</figcaption>
           </figure>`).join("")}</div>
-        ${p.links.length ? `<p class="plinks">${p.links.map((l) => `<a class="u" href="${l.url}" target="_blank" rel="noopener">${l.label} ↗</a>`).join("")}</p>` : ""}
       </div></div></div>
     </article>`).join("");
 
