@@ -1,0 +1,40 @@
+/* =====================================================================
+   Buttons: tiny colour glow behind + white light running on the border
+   (paste at the very end of style.css; targets .choice buttons)
+   ===================================================================== */
+@property --a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+
+.choice { position: relative; isolation: isolate; transition: background .3s, border-color .3s, color .25s, box-shadow .4s, translate .25s var(--ease), transform .45s var(--ease); }
+
+/* White light travelling along the border */
+.choice::before {
+  content: ""; position: absolute; inset: -1px; z-index: 1; border-radius: inherit; padding: 1px; pointer-events: none;
+  background:
+    conic-gradient(from var(--a), transparent 0 55%, rgb(255 255 255 / .35) 72%, rgb(255 255 255 / .95) 86%, transparent 100%),
+    linear-gradient(rgb(255 255 255 / .12), rgb(255 255 255 / .12));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  filter: none; opacity: 0; transition: opacity .45s var(--ease);
+}
+
+/* Tiny, soft colour behind the button */
+.choice::after {
+  content: ""; position: absolute; inset: 3px 6px; z-index: -1; border-radius: inherit; pointer-events: none; padding: 0;
+  background: linear-gradient(110deg, #ff5f6d, #ffb35b, #ffe36b, #4fe3b0, #3ad7ff, #4f8cff, #a35bff, #ff5b9a, #ff5f6d);
+  background-size: 300% 100%;
+  -webkit-mask: none; mask: none;
+  filter: blur(12px); opacity: 0; transform: scale(.85);
+  transition: opacity .5s var(--ease), transform .55s var(--ease);
+}
+
+.choice:hover, .choice:focus-visible { border-color: rgb(255 255 255 / .28); transform: translateY(-1px); }
+.choice:hover::before, .choice:focus-visible::before { opacity: 1; animation: border-spin 2.6s linear infinite; }
+.choice:hover::after, .choice:focus-visible::after { opacity: .55; transform: scale(1); animation: color-flow 5s linear infinite; }
+
+/* Open (white) state: no effects */
+.choice[aria-expanded="true"]::before, .choice[aria-expanded="true"]::after { opacity: 0; }
+
+@keyframes border-spin { to { --a: 360deg; } }
+@keyframes color-flow { to { background-position: 300% 0; } }
+@media (prefers-reduced-motion: reduce) { .choice:hover::before, .choice:hover::after { animation: none; } .choice:hover { transform: none; } }
