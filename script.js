@@ -433,8 +433,8 @@
         },
         {
           "src": "images/nearlyexact-2.png",
-          "alt": "Uncertainty calculation",
-          "cap": "Uncertainty calculation"
+          "alt": "Linear regression and uncertainty results",
+          "cap": "Regression and uncertainty"
         },
         {
           "src": "images/nearlyexact-3.png",
