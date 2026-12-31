@@ -28,13 +28,12 @@
   transition: opacity .5s var(--ease), transform .55s var(--ease);
 }
 
-.choice:hover, .choice:focus-visible { border-color: rgb(255 255 255 / .28); transform: translateY(-1px); }
-.choice:hover::before, .choice:focus-visible::before { opacity: 1; animation: border-spin 2.6s linear infinite; }
-.choice:hover::after, .choice:focus-visible::after { opacity: .55; transform: scale(1); animation: color-flow 5s linear infinite; }
+.choice:is(:hover, [aria-expanded="true"], [aria-pressed="true"]), .choice:focus-visible { border-color: rgb(255 255 255 / .28); transform: translateY(-1px); }
+.choice:is(:hover, [aria-expanded="true"], [aria-pressed="true"])::before, .choice:focus-visible::before { opacity: 1; animation: border-spin 2.6s linear infinite; }
+.choice:is(:hover, [aria-expanded="true"], [aria-pressed="true"])::after, .choice:focus-visible::after { opacity: .55; transform: scale(1); animation: color-flow 5s linear infinite; }
 
-/* Open (white) state: no effects */
-.choice[aria-expanded="true"]::before, .choice[aria-expanded="true"]::after { opacity: 0; }
+
 
 @keyframes border-spin { to { --a: 360deg; } }
 @keyframes color-flow { to { background-position: 300% 0; } }
-@media (prefers-reduced-motion: reduce) { .choice:hover::before, .choice:hover::after { animation: none; } .choice:hover { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .choice:is(:hover, [aria-expanded="true"], [aria-pressed="true"])::before, .choice:is(:hover, [aria-expanded="true"], [aria-pressed="true"])::after { animation: none; } .choice:is(:hover, [aria-expanded="true"], [aria-pressed="true"]) { transform: none; } }

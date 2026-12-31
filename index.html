@@ -1,25 +1,26 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#fff">
+  <meta name="theme-color" content="#0a0a0c">
   <title>Mohammed Bader Tbaïli | Engineering student · EMINES–UM6P</title>
   <meta name="description" content="Mohammed Bader Tbaïli, engineering student at EMINES (UM6P). Python and C# projects, software and engineering work.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Mohammed Bader Tbaïli | Engineering student">
   <meta property="og:description" content="Engineering student at EMINES (UM6P). Python and C# projects, experimental physics and measurement.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0c'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='12' font-weight='700' fill='%23b7a4ff' text-anchor='middle'%3EMBT%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:,">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <script>document.documentElement.classList.add("js"); try { if (localStorage.getItem("portfolio-theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch {}</script>
+  <script>document.documentElement.classList.add("js"); try { if (localStorage.getItem("portfolio-theme") === "light") document.documentElement.dataset.theme = "light"; } catch {}</script>
+  <link rel="stylesheet" href="buttons-hover.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="glass.css">
 </head>
 <body>
   <div class="progress" id="progress"></div>
-  <div class="glow" aria-hidden="true"></div>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
       <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></symbol>
@@ -43,8 +44,8 @@
   </svg>
   <header class="top">
     <div class="wrap bar">
-      <a class="brand" href="#top" style="--h:260" aria-label="Back to top">MBT</a>
-      <nav aria-label="Sections"><button class="u" type="button" data-view="contact" aria-controls="contact" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Contact</button><button id="themeBtn" type="button" aria-label="Light theme" aria-pressed="false" hidden><span class="theme-track" aria-hidden="true"><span class="theme-knob"></span></span>Theme</button></nav>
+      <a class="back-top" href="#top" aria-label="Back to top" title="Back to top">↑</a>
+      <nav aria-label="Sections"><button class="u" type="button" data-view="contact" aria-controls="contact" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Contact</button><button id="themeBtn" type="button" aria-label="Dark theme" aria-pressed="false" hidden><span class="theme-track" aria-hidden="true"><span class="theme-knob"></span></span>Theme</button></nav>
     </div>
   </header>
 
@@ -57,11 +58,11 @@
         <span class="w lit rise" style="--h:215;--d:.2s">Bader</span>
         <span class="w rise" style="--h:340;--d:.28s">Tbaïli</span>
       </h1>
-      <p class="lede rise" style="--d:.4s">I build software with Python and C#.</p>
-      <p class="hero-role"><span>Founder &amp; CEO of</span><strong>BRIEF &amp; NearlyExact</strong></p>
+      <p class="lede rise" style="--d:.4s">I build tools for customer support and experimental physics.</p>
+      <p class="hero-role"><span>Founder &amp; CEO of</span><strong><a href="#project-brief">BRIEF</a> &amp; <a href="#project-nearlyexact">NearlyExact</a></strong></p>
       <nav class="choices rise" aria-label="Explore my work and profiles" style="--d:.5s">
-        <button class="choice" type="button" data-view="work" aria-controls="work" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#i-folder"/></svg>Projects <span>↓</span></button>
         <button class="choice" type="button" data-view="portfolio" aria-controls="about education" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#i-user"/></svg>Portfolio <span>↓</span></button>
+        <button class="choice" type="button" data-view="work" aria-controls="work" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#i-folder"/></svg>Projects <span>↓</span></button>
         <a class="choice" href="https://github.com/tbailimedbader" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>GitHub <span>↗</span></a>
         <a class="choice" href="https://www.linkedin.com/in/mohammed-bader-tba%C3%AFli-5858663aa/" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn <span>↗</span></a>
         <a class="choice" href="https://instagram.com/tbailimedbader" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-instagram"/></svg>Instagram <span>↗</span></a>
@@ -76,7 +77,7 @@
     <section class="block" id="about" data-panel="portfolio" hidden>
       <h2 class="label reveal"><svg class="i" aria-hidden="true"><use href="#i-user"/></svg>Portfolio · About me</h2>
       <div class="about reveal">
-        <p>I have a strong interest in programming, technology and scientific problem-solving. I enjoy exploring how code can turn complex ideas into practical solutions, and I'm continuously strengthening my fundamentals, with C as my current focus.</p>
+        <p>I work mainly in Python and C#. At EMINES, I also explore the hardware behind the code. Building a four-bit processor has given me a reason to follow a calculation all the way down to the transistors. I’m currently learning C.</p>
         <div class="side">
           <h3><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg>Languages</h3>
           <ul class="langs" id="langs"></ul>
