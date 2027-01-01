@@ -16,8 +16,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <script>document.documentElement.classList.add("js"); try { if (localStorage.getItem("portfolio-theme") === "light") document.documentElement.dataset.theme = "light"; } catch {}</script>
   <link rel="stylesheet" href="buttons-hover.css">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="glass.css">
+  <link rel="stylesheet" href="style.css?v=contact-1">
+  <link rel="stylesheet" href="glass.css?v=contact-1">
 </head>
 <body>
   <div class="progress" id="progress"></div>
@@ -45,7 +45,10 @@
   <header class="top">
     <div class="wrap bar">
       <a class="back-top" href="#top" aria-label="Back to top" title="Back to top">↑</a>
-      <nav aria-label="Sections"><button class="u" type="button" data-view="contact" aria-controls="contact" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Contact</button><button id="themeBtn" type="button" aria-label="Dark theme" aria-pressed="false" hidden><span class="theme-track" aria-hidden="true"><span class="theme-knob"></span></span>Theme</button></nav>
+      <nav aria-label="Sections">
+        <a class="u" href="#contact"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Contact</a>
+        <button id="themeBtn" type="button" aria-label="Dark theme" aria-pressed="false" hidden><span class="theme-track" aria-hidden="true"><span class="theme-knob"></span></span>Theme</button>
+      </nav>
     </div>
   </header>
 
@@ -94,15 +97,35 @@
       <ol class="path" id="path"></ol>
     </section>
 
-    <section class="block contact" id="contact" data-panel="contact" hidden>
-      <h2 class="label reveal"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Contact</h2>
-      <p class="ask reveal">Want to build something together?</p>
-      <p class="more reveal">Have a question, an idea or a project in mind? Send me a message and I will reply as soon as I can.</p>
-      <p class="mailrow reveal">
-        <a class="u mail" id="mail" href="mailto:tbailimohammedbader@gmail.com" style="--h:340"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span id="mailText">tbailimohammedbader@gmail.com</span></a>
-        <button class="copy mono" id="copyBtn" type="button" style="--h:150"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg>Copy</button>
-      </p>
-      <p class="socials reveal">
+    <section class="contact glass" id="contact" aria-labelledby="contact-title" tabindex="-1">
+      <svg class="flight" aria-hidden="true" viewBox="0 0 304 212" fill="none">
+        <defs>
+          <linearGradient id="ink" x1="0" y1="1" x2="1" y2="0">
+            <stop stop-color="var(--cyan)"/>
+            <stop offset=".52" stop-color="var(--violet)"/>
+            <stop offset="1" stop-color="var(--pink)"/>
+          </linearGradient>
+          <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse">
+            <circle cx="7.5" cy="7.5" r=".9" fill="currentColor"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#dots)" opacity=".19"/>
+        <path class="trail" d="M-8 195C75 185 90 120 51 132C21 142 84 210 162 120" stroke="url(#ink)" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 6"/>
+        <g class="plane" stroke="url(#ink)" stroke-width="1.8" stroke-linejoin="round">
+          <path d="M98 80 259 25 200 159 165 118 140 143 143 97Z" fill="url(#ink)" fill-opacity=".075"/>
+          <path d="m143 97 116-72-104 82-15 36Z" fill="url(#ink)" fill-opacity=".3"/>
+          <path d="m155 107 45 52 59-134Z" fill="url(#ink)" fill-opacity=".13"/>
+        </g>
+      </svg>
+      <div class="contact-main">
+        <p class="contact-label mono"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Contact</p>
+        <h2 id="contact-title">Let’s work <span>together.</span></h2>
+        <div class="mailrow">
+          <a class="u mail" id="mail" href="mailto:tbailimohammedbader@gmail.com"><span id="mailText">tbailimohammedbader@gmail.com</span></a>
+          <button class="copy" id="copyBtn" type="button" aria-label="Copy email address" title="Copy email address" hidden><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg></button>
+        </div>
+      </div>
+      <p class="socials">
         <a class="u" href="https://github.com/tbailimedbader" target="_blank" rel="noopener" style="--h:260"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>GitHub ↗</a>
         <a class="u" href="https://www.linkedin.com/in/mohammed-bader-tba%C3%AFli-5858663aa/" target="_blank" rel="noopener" style="--h:205"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn ↗</a>
         <a class="u" href="https://instagram.com/tbailimedbader" target="_blank" rel="noopener" style="--h:330"><svg class="i" aria-hidden="true"><use href="#i-instagram"/></svg>Instagram ↗</a>
@@ -117,6 +140,6 @@
 
   <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Picture preview"><img alt=""></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="script.js"></script>
+  <script src="script.js?v=contact-1"></script>
 </body>
 </html>

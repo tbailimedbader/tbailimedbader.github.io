@@ -5,8 +5,7 @@
      EDIT YOUR CONTENT HERE
      ===================================================================== */
 
-  // Logos: each item lists several sources; if one fails the next is tried, then a monogram.
-  // To use your own file, put it first, e.g. "images/logos/solidworks.svg".
+  // Local Devicon and Simple Icons assets. Monochrome logos follow the page theme.
 
   const CONFIG = {
   "email": "tbailimohammedbader@gmail.com",
@@ -16,38 +15,26 @@
       "items": [
         {
           "name": "MATLAB",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg",
-            "https://cdn.simpleicons.org/mathworks/0076a8"
-          ]
+          "src": "images/tools/matlab-original.svg"
         },
         {
           "name": "Simulink",
-          "src": [
-            "https://cdn.simpleicons.org/simulink/e16b1f",
-            "https://cdn.simpleicons.org/mathworks/0076a8"
-          ]
+          "src": "images/tools/mathworks.svg"
         },
         {
           "name": "SolidWorks",
-          "src": [
-            "https://cdn.simpleicons.org/solidworks/ee3224",
-            "https://cdn.simpleicons.org/dassaultsystemes/ffffff"
-          ]
+          "src": "images/tools/dassaultsystemes.svg",
+          "mono": true
         },
         {
           "name": "CATIA",
-          "src": [
-            "https://cdn.simpleicons.org/catia/0078d7",
-            "https://cdn.simpleicons.org/dassaultsystemes/ffffff"
-          ]
+          "src": "images/tools/dassaultsystemes.svg",
+          "mono": true
         },
         {
           "name": "AutoCAD",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/autocad/autocad-original.svg",
-            "https://cdn.simpleicons.org/autodesk/ffffff"
-          ]
+          "src": "images/tools/autodesk.svg",
+          "mono": true
         }
       ]
     },
@@ -56,17 +43,11 @@
       "items": [
         {
           "name": "C",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg",
-            "https://cdn.simpleicons.org/c/a8b9cc"
-          ]
+          "src": "images/tools/c-original.svg"
         },
         {
           "name": "Arduino",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg",
-            "https://cdn.simpleicons.org/arduino/00979d"
-          ]
+          "src": "images/tools/arduino-original.svg"
         }
       ]
     },
@@ -75,24 +56,15 @@
       "items": [
         {
           "name": "NumPy",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg",
-            "https://cdn.simpleicons.org/numpy/4dabcf"
-          ]
+          "src": "images/tools/numpy-original.svg"
         },
         {
           "name": "Pandas",
-          "src": [
-            "https://cdn.simpleicons.org/pandas/e70488",
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg"
-          ]
+          "src": "images/tools/pandas.svg"
         },
         {
           "name": "Matplotlib",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg",
-            "https://cdn.simpleicons.org/plotly/ffffff"
-          ]
+          "src": "images/tools/matplotlib-original.svg"
         }
       ]
     },
@@ -101,31 +73,20 @@
       "items": [
         {
           "name": "HTML5",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg",
-            "https://cdn.simpleicons.org/html5/e34f26"
-          ]
+          "src": "images/tools/html5-original.svg"
         },
         {
           "name": "CSS3",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg",
-            "https://cdn.simpleicons.org/css3/1572b6"
-          ]
+          "src": "images/tools/css3-original.svg"
         },
         {
           "name": "JavaScript",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg",
-            "https://cdn.simpleicons.org/javascript/f7df1e"
-          ]
+          "src": "images/tools/javascript-original.svg"
         },
         {
           "name": "LaTeX",
-          "src": [
-            "https://cdn.simpleicons.org/latex/ffffff",
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/latex/latex-original.svg"
-          ]
+          "src": "images/tools/latex.svg",
+          "mono": true
         }
       ]
     },
@@ -134,37 +95,24 @@
       "items": [
         {
           "name": "Python",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg",
-            "https://cdn.simpleicons.org/python"
-          ]
+          "src": "images/tools/python-original.svg"
         },
         {
           "name": "Flask",
-          "src": [
-            "https://cdn.simpleicons.org/flask/ffffff"
-          ]
+          "src": "images/tools/flask.svg",
+          "mono": true
         },
         {
           "name": "SQLAlchemy",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlalchemy/sqlalchemy-original.svg",
-            "https://cdn.simpleicons.org/sqlalchemy/d71f00"
-          ]
+          "src": "images/tools/sqlalchemy-original.svg"
         },
         {
           "name": "SQLite",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg",
-            "https://cdn.simpleicons.org/sqlite/0f80cc"
-          ]
+          "src": "images/tools/sqlite-original.svg"
         },
         {
           "name": "C#",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg",
-            "https://cdn.simpleicons.org/csharp/9b4f96"
-          ]
+          "src": "images/tools/csharp-original.svg"
         }
       ]
     },
@@ -173,50 +121,32 @@
       "items": [
         {
           "name": "Selenium",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg",
-            "https://cdn.simpleicons.org/selenium/43b02a"
-          ]
+          "src": "images/tools/selenium-original.svg"
         },
         {
           "name": "Java",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg",
-            "https://cdn.simpleicons.org/openjdk/ed8b00"
-          ]
+          "src": "images/tools/java-original.svg"
         },
         {
           "name": "PySide6",
-          "src": [
-            "https://cdn.simpleicons.org/qt/41cd52"
-          ]
+          "src": "images/tools/qt.svg"
         },
         {
           "name": "Git",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg",
-            "https://cdn.simpleicons.org/git/f05032"
-          ]
+          "src": "images/tools/git-original.svg"
         },
         {
           "name": "GitHub",
-          "src": [
-            "https://cdn.simpleicons.org/github/ffffff"
-          ]
+          "src": "images/tools/github.svg",
+          "mono": true
         },
         {
           "name": "Bash",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg",
-            "https://cdn.simpleicons.org/gnubash/4eaa25"
-          ]
+          "src": "images/tools/bash-original.svg"
         },
         {
           "name": "Linux",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg",
-            "https://cdn.simpleicons.org/linux/ffffff"
-          ]
+          "src": "images/tools/linux-original.svg"
         }
       ]
     },
@@ -225,30 +155,19 @@
       "items": [
         {
           "name": "VS Code",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg",
-            "https://cdn.simpleicons.org/visualstudiocode/007acc"
-          ]
+          "src": "images/tools/vscode-original.svg"
         },
         {
           "name": "Visual Studio",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-plain.svg",
-            "https://cdn.simpleicons.org/visualstudio/5c2d91"
-          ]
+          "src": "images/tools/visualstudio-plain.svg"
         },
         {
           "name": "Sublime Text",
-          "src": [
-            "https://cdn.simpleicons.org/sublimetext/ff9800"
-          ]
+          "src": "images/tools/sublimetext.svg"
         },
         {
           "name": "Vim",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vim/vim-original.svg",
-            "https://cdn.simpleicons.org/vim/019733"
-          ]
+          "src": "images/tools/vim-original.svg"
         }
       ]
     },
@@ -257,30 +176,19 @@
       "items": [
         {
           "name": "Photoshop",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-plain.svg",
-            "https://cdn.simpleicons.org/adobephotoshop/31a8ff"
-          ]
+          "src": "images/tools/photoshop-plain.svg"
         },
         {
           "name": "Figma",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg",
-            "https://cdn.simpleicons.org/figma/f24e1e"
-          ]
+          "src": "images/tools/figma-original.svg"
         },
         {
           "name": "Premiere Pro",
-          "src": [
-            "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/premierepro/premierepro-plain.svg",
-            "https://cdn.simpleicons.org/adobepremierepro/9999ff"
-          ]
+          "src": "images/tools/premierepro-plain.svg"
         },
         {
           "name": "draw.io",
-          "src": [
-            "https://cdn.simpleicons.org/diagramsdotnet/f08705"
-          ]
+          "src": "images/tools/diagramsdotnet.svg"
         }
       ]
     }
@@ -640,7 +548,10 @@
     <article id="project-${p.slug}" class="proj reveal" style="--h:${p.hue};--d:${i * 0.08}s">
       <${p.more ? `button class="row" type="button" aria-expanded="false" aria-controls="d${i}"` : 'div class="row"'}>
         <span class="yr mono">${p.year}</span>
-        <span class="thumb${p.cover ? "" : " empty"}">${p.cover ? `<img src="${p.cover}" alt="${esc(p.title + " cover")}" loading="lazy" decoding="async">` : ""}<span class="ph" aria-hidden="true">${ico(p.icon)}</span></span>
+        <span class="thumb${p.cover ? "" : " empty"}">
+          ${p.cover ? `<span class="cover-art"><img src="${p.cover}" alt="${esc(p.title + " cover")}" loading="lazy" decoding="async"></span>` : ""}
+          <span class="ph" aria-hidden="true">${ico(p.icon)}</span>
+        </span>
         <span class="body">
           <strong>${ico(p.icon)}${p.title}</strong>
           <span class="desc">${p.desc}</span>
@@ -687,19 +598,16 @@
       <ul class="logos">${cat.items.map((it) => `
         <li class="logo" style="--h:${hue(n)};--k:${n++}" title="${esc(it.name)}">
           <span class="mark">
-            <img src="${esc(it.src[0])}" data-srcs='${esc(JSON.stringify(it.src))}' data-i="0" data-name="${esc(it.name)}" alt="${esc(it.name)} logo" loading="lazy" decoding="async">
+            <img src="${esc(it.src)}" class="${it.mono ? "ink" : "color"}" data-name="${esc(it.name)}" alt="${esc(it.name)} logo" loading="lazy" decoding="async">
           </span>
           <span class="nm">${esc(it.name)}</span>
         </li>`).join("")}</ul>
     </div>`).join("");
 
-  // If a logo fails, try the next source, then show a monogram.
+  // Keep a readable monogram if a local asset is missing.
   $("#tools").addEventListener("error", (e) => {
     const img = e.target;
     if (img.tagName !== "IMG") return;
-    const srcs = JSON.parse(img.dataset.srcs || "[]");
-    const next = Number(img.dataset.i) + 1;
-    if (next < srcs.length) { img.dataset.i = next; img.src = srcs[next]; return; }
     const m = document.createElement("span");
     m.className = "mono-logo";
     m.textContent = initials(img.dataset.name);
@@ -745,7 +653,7 @@
   }
   // Let the browser lazy-load each image once.
   $$(".shot img, .thumb img").forEach(img => {
-    const miss = () => img.parentElement.classList.add("empty");
+    const miss = () => img.closest(".thumb, .shot").classList.add("empty");
     img.addEventListener("error", miss);
     if (img.hasAttribute("src") && img.complete && !img.naturalWidth) miss();
   });
@@ -782,12 +690,13 @@
   const mail = $("#mail");
   $("#mailText").textContent = CONFIG.email;
   mail.href = `mailto:${CONFIG.email}`;
+  $("#copyBtn").hidden = false;
   $("#copyBtn").addEventListener("click", async () => {
     try { await navigator.clipboard.writeText(CONFIG.email); toast("Email copied"); }
     catch {
-      const r = document.createRange(); r.selectNodeContents(mail);
+      const r = document.createRange(); r.selectNodeContents($("#mailText"));
       const s = getSelection(); s.removeAllRanges(); s.addRange(r);
-      toast("Press Ctrl+C to copy");
+      toast("Email selected. Use Copy to save it.");
     }
   });
 
@@ -936,7 +845,7 @@
     els.forEach((el) => el.classList.add("in"));
   }
 
-  $$(".proj,.about,.path > li,#currently-working article,.stack,.contact").forEach(el => el.classList.add("glass"));
+  $$(".proj,.about,.path > li,#currently-working article,.stack").forEach(el => el.classList.add("glass"));
   /* ---------- Motion layer ---------- */
   let nameLetter = 0;
   $$(".name .w").forEach((w) => {
