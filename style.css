@@ -139,8 +139,13 @@ a, .row, .w, .path > li, .copy, .back-top, .logo { --c: hsl(var(--h, 215) var(--
 
 .thumb { position: relative; align-self: start; width: 112px; aspect-ratio: 4 / 3; overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: rgb(255 255 255 / .03); transition: border-color .3s, transform .4s var(--ease); }
 .thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease); }
-.row:hover .thumb, .path > li:hover .thumb { border-color: var(--c); transform: translateY(-2px); }
-.row:hover .thumb img, .path > li:hover .thumb img { transform: scale(1.07); }
+.path > li:hover .thumb { border-color: var(--c); transform: translateY(-2px); }
+.path > li:hover .thumb img { transform: scale(1.07); }
+.proj .row:is(:hover, :focus-visible) .thumb { border-color: var(--c); }
+@media (prefers-reduced-motion: no-preference) {
+  .proj .row:is(:hover, :focus-visible) .thumb { transform: translateY(-4px) rotate(-2deg); }
+  .proj .row:is(:hover, :focus-visible) .thumb img { transform: scale(1.08); }
+}
 .thumb .ph { gap: 4px; font-size: 10.5px; }
 .thumb.empty { border-style: dashed; }
 .thumb.empty img { display: none; }
