@@ -535,3 +535,27 @@ html.instant-theme,html.instant-theme *,html.instant-theme *::before,html.instan
 .project-video {width:min(100%,900px);margin:20px auto 14px;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:#08090c}
 .project-video video {display:block;width:100%;max-height:70vh;aspect-ratio:16/9;object-fit:contain}
 #project-nibblecore .thumb img,#project-nibblecore .shot img {object-fit:contain;background:#fff}
+
+/* Ambient background */
+body { isolation: isolate; }
+body::before {
+  content: "";
+  position: fixed;
+  inset: -12vmax;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 24% 34%, var(--ambient-violet, rgb(150 105 255 / .14)), transparent 46%),
+    radial-gradient(ellipse at 74% 64%, var(--ambient-blue, rgb(60 175 255 / .12)), transparent 44%);
+}
+html[data-theme="light"] {
+  --ambient-violet: rgb(133 85 242 / .14);
+  --ambient-blue: rgb(46 156 230 / .14);
+}
+@media (prefers-reduced-motion: no-preference) {
+  body::before { animation: ambient-drift 14s ease-in-out infinite alternate; }
+  @keyframes ambient-drift {
+    from { transform: translate3d(-6vw, -4vh, 0) scale(1); }
+    to { transform: translate3d(7vw, 5vh, 0) scale(1.12); }
+  }
+}
